@@ -44,11 +44,3 @@ Each phase builds on the last. You can start from the beginning or jump to where
 - **Not a developer?** [Topic 7 (Beyond Code)](Topics/07-beyond-code.md) maps the framework to QA, PM, DevOps, and Docs roles with starter actions.
 
 ---
-
-## Additional Resources
-
-| File | Description |
-|---|---|
-| [metadata.yaml](metadata.yaml) | Article metadata (tags, audience, reading time) |
-| [social-snippets.md](social-snippets.md) | Ready-to-use social media snippets for promoting this guide |
-| [review-log.md](review-log.md) | Full editorial log of all review and humanization changes |
